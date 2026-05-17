@@ -5,7 +5,7 @@
 	(uuid "5cda2a3a-70e6-41be-a264-d5692fe41f45")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x05_Pin"
+		(symbol "Connector:Conn_01x06_Socket"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -15,8 +15,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J1"
-				(at 0.635 10.16 0)
+			(property "Reference" "J"
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "ISP-Pins"
-				(at 0.635 7.62 0)
+			(property "Value" "Conn_01x06_Socket"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_Harwin:Harwin_M20-89005xx_1x05_P2.54mm_Horizontal"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x05, script generated"
+			(property "Description" "Generic connector, single row, 01x06, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,65 +100,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x05_Pin_1_1"
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "Conn_01x06_Socket_1_1"
 				(polyline
 					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
+						(xy -1.27 5.08) (xy -0.508 5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -170,7 +115,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
+						(xy -1.27 2.54) (xy -0.508 2.54)
 					)
 					(stroke
 						(width 0.1524)
@@ -182,7 +127,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 0) (xy 0.8636 0)
+						(xy -1.27 0) (xy -0.508 0)
 					)
 					(stroke
 						(width 0.1524)
@@ -194,7 +139,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
 					(stroke
 						(width 0.1524)
@@ -206,7 +151,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -216,8 +161,92 @@
 						(type none)
 					)
 				)
-				(pin input line
-					(at 5.08 5.08 180)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -226,7 +255,7 @@
 							)
 						)
 					)
-					(number "D10"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -234,8 +263,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 5.08 2.54 180)
+				(pin passive line
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -244,7 +273,7 @@
 							)
 						)
 					)
-					(number "D11"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -252,8 +281,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 5.08 0 180)
+				(pin passive line
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -262,7 +291,7 @@
 							)
 						)
 					)
-					(number "D12"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -270,8 +299,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 5.08 -2.54 180)
+				(pin passive line
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -280,7 +309,7 @@
 							)
 						)
 					)
-					(number "D13"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -288,8 +317,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 5.08 -5.08 180)
+				(pin passive line
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -298,7 +327,25 @@
 							)
 						)
 					)
-					(number "GND"
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -553,8 +600,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "BT"
-				(at 2.54 2.54 0)
+			(property "Reference" "BT1"
+				(at 3.81 1.8416 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -564,8 +611,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Battery"
-				(at 2.54 0 0)
+			(property "Value" "Power"
+				(at 3.81 -0.6984 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -575,7 +622,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 				(at 0 1.524 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -771,7 +818,7 @@
 				)
 			)
 			(symbol "Battery_1_1"
-				(pin passive line
+				(pin power_out line
 					(at 0 5.08 270)
 					(length 2.54)
 					(name "+"
@@ -1477,26 +1524,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.7 36.83 0)
+			(property "Reference" "U3"
+				(at -21.59 36.9002 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "ATmega328-P"
-				(at 2.54 -36.83 0)
+				(at -21.59 34.3602 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
 			(property "Footprint" "Package_DIP:DIP-28_W7.62mm"
@@ -1587,7 +1632,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -12.7 180)
 					(length 2.54)
 					(name "PD0"
@@ -1605,7 +1650,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -15.24 180)
 					(length 2.54)
 					(name "PD1"
@@ -1641,7 +1686,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -20.32 180)
 					(length 2.54)
 					(name "PD3"
@@ -1659,7 +1704,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -22.86 180)
 					(length 2.54)
 					(name "PD4"
@@ -1749,7 +1794,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -25.4 180)
 					(length 2.54)
 					(name "PD5"
@@ -1767,7 +1812,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -27.94 180)
 					(length 2.54)
 					(name "PD6"
@@ -1785,7 +1830,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -30.48 180)
 					(length 2.54)
 					(name "PD7"
@@ -1966,7 +2011,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 7.62 180)
 					(length 2.54)
 					(name "PC0"
@@ -1984,7 +2029,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 5.08 180)
 					(length 2.54)
 					(name "PC1"
@@ -2002,7 +2047,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 2.54 180)
 					(length 2.54)
 					(name "PC2"
@@ -2020,7 +2065,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 0 180)
 					(length 2.54)
 					(name "PC3"
@@ -2038,7 +2083,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -2.54 180)
 					(length 2.54)
 					(name "PC4"
@@ -2056,7 +2101,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 15.24 -5.08 180)
 					(length 2.54)
 					(name "PC5"
@@ -2590,16 +2635,22 @@
 		)
 	)
 	(junction
-		(at 133.35 105.41)
+		(at 132.08 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "01bc08d0-4ad2-4320-94bd-545e6c37ec5e")
+		(uuid "011af156-32ce-48ba-9e97-2d9dc6601c1b")
+	)
+	(junction
+		(at 115.57 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "021b092a-2a03-40fa-a5d9-294271b67b75")
 	)
 	(junction
 		(at 172.72 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "161b4000-a459-4d35-996f-21f5621c1e71")
+		(uuid "15268bb3-8fea-4bfc-84f9-31187df9df50")
 	)
 	(junction
 		(at 147.32 91.44)
@@ -2614,10 +2665,10 @@
 		(uuid "41afab4c-c2fd-4c39-8261-4ffb6d110f36")
 	)
 	(junction
-		(at 114.3 137.16)
+		(at 133.35 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4bb09905-2314-4a74-ad63-a75dacc159a2")
+		(uuid "5a8531a6-5ec2-4da2-8741-805f9e80b036")
 	)
 	(junction
 		(at 147.32 83.82)
@@ -2632,28 +2683,16 @@
 		(uuid "6e1e2de1-462b-4eba-b415-f90ce85dae9f")
 	)
 	(junction
-		(at 77.47 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ebe5159-2859-4c82-a12d-3f489f684a58")
-	)
-	(junction
-		(at 132.08 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8776de9c-8cb0-4621-ad00-87ee98cea3e9")
-	)
-	(junction
 		(at 114.3 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b9d382e-23a1-443b-a8d4-842e51438f7f")
 	)
 	(junction
-		(at 54.61 45.72)
+		(at 77.47 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "98a95402-06d8-46f3-b938-23a9fd9cabdc")
+		(uuid "94eb06b3-0dad-4de3-bca2-b29e34161459")
 	)
 	(junction
 		(at 82.55 45.72)
@@ -2691,6 +2730,12 @@
 		(color 0 0 0 0)
 		(uuid "d4b1a366-5eb9-4a57-8d40-9be8f4d936c4")
 	)
+	(junction
+		(at 54.61 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1f7006e-3c5c-4921-97cc-d862553034fb")
+	)
 	(wire
 		(pts
 			(xy 82.55 105.41) (xy 82.55 124.46)
@@ -2700,46 +2745,6 @@
 			(type default)
 		)
 		(uuid "0153e322-65c5-4dd4-a2fe-66748efee0be")
-	)
-	(wire
-		(pts
-			(xy 181.61 86.36) (xy 187.96 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05e286ea-63e8-46dd-9423-ad7930f8ad68")
-	)
-	(wire
-		(pts
-			(xy 184.15 102.87) (xy 184.15 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "064e96bb-846e-4f60-9d6a-eeac5e55dea4")
-	)
-	(wire
-		(pts
-			(xy 185.42 93.98) (xy 185.42 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06c3c97b-ffdb-49d6-8cb9-59d95473920c")
-	)
-	(wire
-		(pts
-			(xy 182.88 88.9) (xy 187.96 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "078d6773-c1d3-4ddf-a1f9-02ffab463dae")
 	)
 	(wire
 		(pts
@@ -2753,6 +2758,36 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 93.98) (xy 171.45 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a8eae43-b570-4a04-a554-548158121a7d")
+	)
+	(wire
+		(pts
+			(xy 171.45 71.12) (xy 142.24 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b0228d1-b7b6-4247-93b8-dbdc56418c05")
+	)
+	(wire
+		(pts
+			(xy 181.61 91.44) (xy 181.61 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bbcd1b5-d17f-4c4f-906c-3497b5fc30e0")
+	)
+	(wire
+		(pts
 			(xy 149.86 72.39) (xy 172.72 72.39)
 		)
 		(stroke
@@ -2763,6 +2798,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 86.36) (xy 179.07 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11f7829e-8f3f-45d9-9413-3d1265f88d4e")
+	)
+	(wire
+		(pts
 			(xy 132.08 144.78) (xy 92.71 144.78)
 		)
 		(stroke
@@ -2770,16 +2815,6 @@
 			(type default)
 		)
 		(uuid "12b73b84-9594-499e-9e26-7bb1dc5da15b")
-	)
-	(wire
-		(pts
-			(xy 185.42 137.16) (xy 114.3 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14c1602f-91c7-46fa-b4d4-411ad7a9fa52")
 	)
 	(wire
 		(pts
@@ -2810,6 +2845,16 @@
 			(type default)
 		)
 		(uuid "18bd0800-0047-4835-b202-c9131a20d2b6")
+	)
+	(wire
+		(pts
+			(xy 172.72 106.68) (xy 177.8 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "195f20dd-c999-42a6-a8bc-0e384a9b8202")
 	)
 	(wire
 		(pts
@@ -2873,26 +2918,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 106.68) (xy 172.72 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2740ffa2-b23b-42c3-8aef-782f205da4a3")
-	)
-	(wire
-		(pts
-			(xy 181.61 86.36) (xy 181.61 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29663f2e-c6a9-4e3e-a39f-bb9dac8b9e4a")
-	)
-	(wire
-		(pts
 			(xy 93.98 110.49) (xy 93.98 146.05)
 		)
 		(stroke
@@ -2900,6 +2925,16 @@
 			(type default)
 		)
 		(uuid "2b4f8947-56e4-4194-a14e-c05a3f02d512")
+	)
+	(wire
+		(pts
+			(xy 190.5 91.44) (xy 181.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e27ab97-d322-4be2-82aa-0baa7546f93b")
 	)
 	(wire
 		(pts
@@ -2923,16 +2958,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 91.44) (xy 187.96 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33dbbf26-b02b-4771-944d-fba88d3c57c1")
-	)
-	(wire
-		(pts
 			(xy 77.47 45.72) (xy 82.55 45.72)
 		)
 		(stroke
@@ -2950,6 +2975,16 @@
 			(type default)
 		)
 		(uuid "36e13721-be25-46be-b8f5-76204f1b9664")
+	)
+	(wire
+		(pts
+			(xy 181.61 105.41) (xy 143.51 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3830e272-5ec2-496b-ae48-2a6080932024")
 	)
 	(wire
 		(pts
@@ -2973,23 +3008,33 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 93.98) (xy 187.96 93.98)
+			(xy 140.97 102.87) (xy 140.97 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "408ab102-1114-4781-9cf4-1e7925e6e0a6")
+		(uuid "3a928da3-b1f8-439e-8cc2-e22224210f1a")
 	)
 	(wire
 		(pts
-			(xy 181.61 105.41) (xy 133.35 105.41)
+			(xy 179.07 102.87) (xy 140.97 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "441256ad-ba84-4859-9aa0-8953639e9834")
+		(uuid "3e4c5034-b9d6-4bf3-b3e0-bfd98b993d3b")
+	)
+	(wire
+		(pts
+			(xy 180.34 88.9) (xy 190.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41ed292a-96fa-445d-a5df-eee9992d71e6")
 	)
 	(wire
 		(pts
@@ -3023,16 +3068,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 104.14) (xy 138.43 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b8f6f8d-a3e1-4abd-a2d7-4f007eb26f96")
-	)
-	(wire
-		(pts
 			(xy 129.54 81.28) (xy 132.08 81.28)
 		)
 		(stroke
@@ -3040,6 +3075,16 @@
 			(type default)
 		)
 		(uuid "4bd0b99c-161a-40dc-9bf7-9733ddec19cf")
+	)
+	(wire
+		(pts
+			(xy 142.24 44.45) (xy 115.57 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bf05038-7fb6-495b-99e4-1de09243b6bc")
 	)
 	(wire
 		(pts
@@ -3053,16 +3098,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 83.82) (xy 180.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5127348e-c2bf-4a2c-abb0-d32e8d076da1")
-	)
-	(wire
-		(pts
 			(xy 139.7 86.36) (xy 139.7 91.44)
 		)
 		(stroke
@@ -3070,16 +3105,6 @@
 			(type default)
 		)
 		(uuid "52ecd6e1-21ab-4a82-b046-767df02f5a80")
-	)
-	(wire
-		(pts
-			(xy 138.43 104.14) (xy 138.43 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56e40045-feba-470f-949d-3ed5171d0568")
 	)
 	(wire
 		(pts
@@ -3113,6 +3138,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 45.72) (xy 116.84 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fd777f9-cffc-49cb-8779-75e19af351ad")
+	)
+	(wire
+		(pts
 			(xy 116.84 45.72) (xy 149.86 45.72)
 		)
 		(stroke
@@ -3130,6 +3165,16 @@
 			(type default)
 		)
 		(uuid "69c88db9-29ee-4974-9d06-34d7e59d4f7a")
+	)
+	(wire
+		(pts
+			(xy 133.35 76.2) (xy 140.97 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "723b74c6-5379-4887-a488-36c45070ebb9")
 	)
 	(wire
 		(pts
@@ -3153,7 +3198,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 78.74) (xy 129.54 78.74)
+			(xy 142.24 78.74) (xy 129.54 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3163,7 +3208,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 76.2) (xy 129.54 76.2)
+			(xy 129.54 76.2) (xy 133.35 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3173,7 +3218,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 81.28) (xy 132.08 102.87)
+			(xy 132.08 81.28) (xy 132.08 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3193,6 +3238,26 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 104.14) (xy 180.34 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc1775b-06e1-49a1-8778-51f6a213e5ee")
+	)
+	(wire
+		(pts
+			(xy 143.51 105.41) (xy 143.51 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bcbc08d-ef1d-456e-a2e1-15bc4b3fdfb4")
+	)
+	(wire
+		(pts
 			(xy 151.13 95.25) (xy 147.32 95.25)
 		)
 		(stroke
@@ -3203,13 +3268,23 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 88.9) (xy 182.88 104.14)
+			(xy 142.24 78.74) (xy 142.24 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7fca7215-e68d-4508-9bd9-0cafb06cb22a")
+		(uuid "7c9f15e9-7606-42db-b30e-f055404c3679")
+	)
+	(wire
+		(pts
+			(xy 143.51 81.28) (xy 132.08 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e80840a-fbad-4591-b503-6f4ff0be424e")
 	)
 	(wire
 		(pts
@@ -3303,16 +3378,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 83.82) (xy 187.96 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92589212-cebe-4f34-a60a-ba330cb896f6")
-	)
-	(wire
-		(pts
 			(xy 186.69 67.31) (xy 186.69 66.04)
 		)
 		(stroke
@@ -3323,13 +3388,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 133.35 105.41)
+			(xy 142.24 104.14) (xy 180.34 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3531967-6922-498b-bec8-6fd8b7de8190")
+		(uuid "971d46fb-e597-4cc4-9673-fec5fdc7c7ba")
 	)
 	(wire
 		(pts
@@ -3383,6 +3448,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 86.36) (xy 179.07 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa0d8ea3-c434-4abc-a632-3c620799890e")
+	)
+	(wire
+		(pts
 			(xy 92.71 111.76) (xy 76.2 111.76)
 		)
 		(stroke
@@ -3400,6 +3475,16 @@
 			(type default)
 		)
 		(uuid "af955d8a-de31-4674-bf15-4605b0c9d24b")
+	)
+	(wire
+		(pts
+			(xy 142.24 71.12) (xy 142.24 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a2cbfb-f1bb-4fbc-ae16-67898adee051")
 	)
 	(wire
 		(pts
@@ -3443,6 +3528,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 106.68) (xy 172.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c29d3dfb-35aa-4e89-90ec-d329ea1a34a1")
+	)
+	(wire
+		(pts
+			(xy 190.5 93.98) (xy 171.45 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7a88619-cab6-4f48-8468-4fdabf6dc660")
+	)
+	(wire
+		(pts
 			(xy 186.69 58.42) (xy 186.69 45.72)
 		)
 		(stroke
@@ -3453,23 +3558,33 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 106.68) (xy 172.72 106.68)
+			(xy 177.8 83.82) (xy 177.8 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c98d8b08-4a18-4214-8abc-1a0abf5f9084")
+		(uuid "c9822c09-ae64-40a0-9bc0-f3687f68c100")
 	)
 	(wire
 		(pts
-			(xy 132.08 102.87) (xy 184.15 102.87)
+			(xy 190.5 83.82) (xy 177.8 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cdbe9605-f59a-4118-a003-708dc950c711")
+		(uuid "cf655e10-e87d-437b-b0fa-38777bc5c963")
+	)
+	(wire
+		(pts
+			(xy 115.57 44.45) (xy 115.57 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d09255c5-fc9a-426f-8df4-21b688dbe02f")
 	)
 	(wire
 		(pts
@@ -3503,13 +3618,23 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 45.72) (xy 116.84 45.72)
+			(xy 114.3 45.72) (xy 115.57 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e33882f3-2e6d-479f-8253-d49e5593a45f")
+	)
+	(wire
+		(pts
+			(xy 54.61 45.72) (xy 58.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4479fce-94d2-4fb3-ac48-b717b1443f51")
 	)
 	(wire
 		(pts
@@ -3550,16 +3675,6 @@
 			(type default)
 		)
 		(uuid "f0ead5a5-dc2b-4024-99c5-6ef6eb5808a0")
-	)
-	(wire
-		(pts
-			(xy 132.08 102.87) (xy 132.08 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3efcf44-0c28-4a60-ada0-7c9bafd14dc0")
 	)
 	(wire
 		(pts
@@ -3613,7 +3728,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 105.41) (xy 133.35 76.2)
+			(xy 133.35 76.2) (xy 133.35 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3630,16 +3745,6 @@
 			(type default)
 		)
 		(uuid "ff26834e-f238-4da3-a1b9-e35b346a96c6")
-	)
-	(wire
-		(pts
-			(xy 54.61 45.72) (xy 58.42 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff7cb6a4-d42b-42c1-8ca9-1a5e1001a703")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -3672,7 +3777,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 151.13 96.2152 0)
 			(hide yes)
 			(show_name no)
@@ -3754,7 +3859,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 40.64 49.276 90)
 			(hide yes)
 			(show_name no)
@@ -3836,6 +3941,164 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 190.5 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17b1feae-d0fe-4b83-ab30-eefee6860068")
+		(property "Reference" "#PWR024"
+			(at 185.42 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 186.69 96.3929 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7f9ff56-4734-4214-ae5e-4219bbcc4bf1")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1bb2ce0b-09b3-48bf-9a6f-b0f18971b105")
+		(property "Reference" "#PWR023"
+			(at 134.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 129.6669 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2617095-171d-4bee-8a73-d598ad355143")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 91.44 72.39 180)
 		(unit 1)
@@ -3869,7 +4132,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 90.4748 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4076,6 +4339,164 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
+		(at 129.54 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "317e89a3-644c-4066-83af-4c614523df28")
+		(property "Reference" "#PWR013"
+			(at 134.62 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 96.6469 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48306c0e-138c-4897-a567-80ee4d2ac0b2")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32d4e549-9015-4e57-b1e3-2200995873af")
+		(property "Reference" "#PWR012"
+			(at 134.62 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 94.1069 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db9341ed-ada5-407b-8581-7a06199bb28e")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
 		(at 158.75 95.25 90)
 		(unit 1)
 		(body_style 1)
@@ -4187,7 +4608,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 151.638 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -4230,95 +4651,6 @@
 			(project "TempMeter"
 				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x05_Pin")
-		(at 193.04 88.9 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "43543a7d-7ee1-43c7-bc3e-a19e91503d6f")
-		(property "Reference" "J1"
-			(at 192.405 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ISP-Pins"
-			(at 192.405 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 193.04 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 193.04 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "D13"
-			(uuid "a9aa30b7-dc7b-4048-a85c-29efc11c59dc")
-		)
-		(pin "GND"
-			(uuid "eb49d845-bdaf-42f9-a614-f6b9d4061184")
-		)
-		(pin "D10"
-			(uuid "3e80c754-625e-4616-a61b-b642ae2db0d5")
-		)
-		(pin "D11"
-			(uuid "e2861f92-7327-477f-a25b-236a2aa86887")
-		)
-		(pin "D12"
-			(uuid "105bfee2-533d-41fd-9295-78b8a4ef1670")
-		)
-		(instances
-			(project "TempMeter"
-				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -4403,6 +4735,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x06_Socket")
+		(at 195.58 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54cf1361-b4cb-44c9-922f-f57cd0294bfc")
+		(property "Reference" "J1"
+			(at 196.85 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x06_Socket"
+			(at 196.85 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 195.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "5243996d-0f68-40d8-b3b0-823268446acf")
+		)
+		(pin "5"
+			(uuid "e7530762-1345-45ee-9820-1211bae29aa8")
+		)
+		(pin "4"
+			(uuid "4c7443b0-d75e-454f-8fa8-fc2bbce24c31")
+		)
+		(pin "2"
+			(uuid "67ffe286-e64f-407e-a77c-c8042682b7b3")
+		)
+		(pin "1"
+			(uuid "8765be3b-5aac-4c1b-8558-d6c0f1b8d7b6")
+		)
+		(pin "6"
+			(uuid "6826e2a4-79c9-427f-a30d-5a424ad3502a")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 107.95 55.88 90)
 		(unit 1)
@@ -4434,7 +4860,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 111.76 54.9148 0)
 			(hide yes)
 			(show_name no)
@@ -4592,7 +5018,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Sensor:ASAIR_AM2302_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 166.37 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4647,6 +5073,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d6129be-f600-4984-afd2-d855d6e9239f")
+		(property "Reference" "#PWR015"
+			(at 134.62 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 101.7269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3680f261-0217-4301-8aa6-1381b85a8d62")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 73.66 55.88 270)
 		(unit 1)
@@ -4678,7 +5183,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm"
 			(at 69.85 56.8452 0)
 			(hide yes)
 			(show_name no)
@@ -4758,7 +5263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CustomModules:ST7789 Module"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
 			(at 29.718 109.474 0)
 			(hide yes)
 			(show_name no)
@@ -4856,7 +5361,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 127 54.9148 0)
 			(hide yes)
 			(show_name no)
@@ -4985,6 +5490,85 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
+		(at 129.54 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c006dee-b18c-4975-956d-d7e9fb91cf47")
+		(property "Reference" "#PWR022"
+			(at 134.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 127.1269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc1471d7-c8ee-4396-97fb-c29171e8f704")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
 		(at 66.04 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -5093,7 +5677,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm"
 			(at 62.23 54.9148 0)
 			(hide yes)
 			(show_name no)
@@ -5142,6 +5726,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9258438a-34f3-4b53-b8b7-ecafe5622a9a")
+		(property "Reference" "#PWR017"
+			(at 134.62 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 111.8869 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ff521d4-79e2-4b8a-a9e9-2dadbc27e441")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 186.69 62.23 180)
 		(unit 1)
@@ -5175,7 +5838,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 188.468 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -5304,6 +5967,85 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
+		(at 129.54 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae83ed9f-94de-4bb5-b1de-ccebc84e7317")
+		(property "Reference" "#PWR018"
+			(at 134.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 114.4269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a87d3517-1837-4e27-b6e6-10785f8c0261")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
 		(at 44.45 124.46 270)
 		(unit 1)
 		(body_style 1)
@@ -5376,6 +6118,243 @@
 			(project "TempMeter"
 				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b48cf475-ea12-4a61-bb24-11a3723fd35e")
+		(property "Reference" "#PWR011"
+			(at 134.62 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 91.5669 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cd9ae65-5f81-47fe-8ccf-155f8558dcf9")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b87ce859-30dc-4f10-915a-8efd698c76b4")
+		(property "Reference" "#PWR019"
+			(at 134.62 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 119.5069 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b04fff04-834d-46fc-aff1-e042f20b1113")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be685819-afb7-4ae9-99a4-77c85d47cc37")
+		(property "Reference" "#PWR016"
+			(at 134.62 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 104.2669 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4a64223-6ebf-444e-93af-54c8ea8a1179")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5574,7 +6553,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 158.75 79.0448 0)
 			(hide yes)
 			(show_name no)
@@ -5699,6 +6678,85 @@
 			(project "TempMeter"
 				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
 					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ebe5d87c-514b-4748-bff8-c88a62853b42")
+		(property "Reference" "#PWR014"
+			(at 134.62 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 99.1869 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c60f4ed-0a7f-4ade-b3c5-ce474d221559")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5858,6 +6916,164 @@
 			(project "TempMeter"
 				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2cda511-3ce3-4c39-adfb-75dfe71faca2")
+		(property "Reference" "#PWR021"
+			(at 134.62 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 124.5869 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c9983c9-0767-4ba0-b8e8-90c45375845e")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc491547-9c92-44d7-8ea6-e4d9f70efeea")
+		(property "Reference" "#PWR020"
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 133.35 122.0469 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96820eff-7f19-489e-88fc-de71abba3d27")
+		)
+		(instances
+			(project "TempMeter"
+				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
