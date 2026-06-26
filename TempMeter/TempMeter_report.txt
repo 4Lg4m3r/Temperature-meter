@@ -1,0 +1,58 @@
+PCB statistics report
+=====================
+- Date: 26/06/2026 8.59.40
+- Project: TempMeter
+- Board name: TempMeter
+
+Board
+-----
+- Width: 65,2829 mm
+- Height: 40,6400 mm
+- Area: 2256,83 mm²
+- Front copper area: 1626,154 mm²
+- Back copper area: 1744,422 mm²
+- Min track clearance: 0,2000 mm
+- Min track width: 0,2000 mm
+- Min drill diameter: 0,3000 mm
+- Board stackup thickness: 1,5790 mm
+
+- Front footprint area: 1289,788 mm²
+- Back footprint area: 276,514 mm²
+- Front component density: 57,15 %
+- Back component density: 12,25 %
+Pads
+----
+- Through hole: 58
+- SMD: 32
+- Connector: 0
+- NPTH: 4
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 25
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |         10 |         0 |    10 |
+|SMD:          |          9 |         0 |     9 |
+|Unspecified:  |         12 |         0 |    12 |
+|Total:        |         31 |         0 |    31 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|    38 | Round | 0,8000 mm | 0,8000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    25 | Round | 0,3000 mm | 0,3000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    14 | Round | 1,0000 mm | 1,0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     6 | Round | 1,3000 mm | 1,3000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 4,3000 mm | 4,3000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
