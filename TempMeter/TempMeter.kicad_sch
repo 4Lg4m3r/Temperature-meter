@@ -3255,12 +3255,6 @@
 		(uuid "d27c21df-b079-4867-8fca-1fb7d1797c51")
 	)
 	(junction
-		(at 82.55 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4b1a366-5eb9-4a57-8d40-9be8f4d936c4")
-	)
-	(junction
 		(at 180.34 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3271,16 +3265,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f1f7006e-3c5c-4921-97cc-d862553034fb")
-	)
-	(wire
-		(pts
-			(xy 82.55 105.41) (xy 82.55 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0153e322-65c5-4dd4-a2fe-66748efee0be")
 	)
 	(wire
 		(pts
@@ -3341,6 +3325,16 @@
 			(type default)
 		)
 		(uuid "0f42df8d-9e8b-4372-948b-6867c954fa72")
+	)
+	(wire
+		(pts
+			(xy 50.8 105.41) (xy 50.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f80367c-0e92-4e73-bc82-69d7c2f386dd")
 	)
 	(wire
 		(pts
@@ -3411,6 +3405,16 @@
 			(type default)
 		)
 		(uuid "195f20dd-c999-42a6-a8bc-0e384a9b8202")
+	)
+	(wire
+		(pts
+			(xy 129.54 124.46) (xy 138.43 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "199f1008-b610-453c-8df1-a30e98260312")
 	)
 	(wire
 		(pts
@@ -3511,6 +3515,16 @@
 			(type default)
 		)
 		(uuid "30f55e6e-6b1d-4c1a-8fd7-c53b1999fcbe")
+	)
+	(wire
+		(pts
+			(xy 99.06 151.13) (xy 99.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3481d94c-ceab-4aa6-9107-f96ce1b2296c")
 	)
 	(wire
 		(pts
@@ -3654,7 +3668,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 45.72) (xy 82.55 105.41)
+			(xy 82.55 45.72) (xy 82.55 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3944,16 +3958,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 105.41) (xy 82.55 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87404259-93dc-442f-9aa7-ceaf4ca3a264")
-	)
-	(wire
-		(pts
 			(xy 60.96 107.95) (xy 96.52 107.95)
 		)
 		(stroke
@@ -4031,6 +4035,16 @@
 			(type default)
 		)
 		(uuid "981fab85-2c24-403c-a7c0-bc860d3d6c49")
+	)
+	(wire
+		(pts
+			(xy 138.43 151.13) (xy 99.06 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c01cb10-1c65-47ea-8310-e6b59fdaa155")
 	)
 	(wire
 		(pts
@@ -4204,6 +4218,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 105.41) (xy 50.8 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c965c645-87a8-4300-81bf-cbbb2f6f2b1a")
+	)
+	(wire
+		(pts
 			(xy 177.8 83.82) (xy 177.8 106.68)
 		)
 		(stroke
@@ -4294,16 +4318,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 113.03) (xy 50.8 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e67ef716-1381-4ba8-aaae-034e67240fe9")
-	)
-	(wire
-		(pts
 			(xy 93.98 146.05) (xy 133.35 146.05)
 		)
 		(stroke
@@ -4341,6 +4355,16 @@
 			(type default)
 		)
 		(uuid "f595af4b-a91a-4b74-b0ec-7f72e8de15d0")
+	)
+	(wire
+		(pts
+			(xy 138.43 124.46) (xy 138.43 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6072b4a-8ac9-4a19-87cf-cdcbddd1538a")
 	)
 	(wire
 		(pts
@@ -8453,85 +8477,6 @@
 			(project "TempMeter"
 				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 129.54 124.46 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f2cda511-3ce3-4c39-adfb-75dfe71faca2")
-		(property "Reference" "#PWR021"
-			(at 134.62 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 133.35 124.5869 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 129.54 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c9983c9-0767-4ba0-b8e8-90c45375845e")
-		)
-		(instances
-			(project "TempMeter"
-				(path "/5cda2a3a-70e6-41be-a264-d5692fe41f45"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
